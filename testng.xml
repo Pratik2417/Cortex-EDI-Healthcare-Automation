@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="HealthcarePracticeManagementRegressionSuite">
+    <test name="CortexSystemCoreExecution">
+        <classes>
+            <class name="com.healthcare.tests.ui.CortexUiWorkflowsTest"/>
+            <class name="com.healthcare.tests.api.HealthcareApiTest"/>
+            <class name="com.healthcare.tests.edi.EdiTransactionTest"/>
+        </classes>
+    </test>
+</suite>
